@@ -12,7 +12,7 @@ export default function LoginForm() {
             <div className="flex flex-col gap-8 items-center">
                 <Navbar />
                 <div className="sigin_outer_div">
-                    <div className="siginin_title">Sign In</div>
+                    <div className="siginin_title">Login In</div>
                     <div className="tittle_line"></div>
                     <div className="input_gap">
                         <div className="input_outer_box">
@@ -46,7 +46,7 @@ export default function LoginForm() {
                 >
 
                     <span className="absolute bottom-[18px] left-[25px] text-white font-['Barlow_Semi_Condensed'] font-semibold text-[18px] leading-[120%] tracking-[0.8px] uppercase">
-                        NEXT
+                        LOGIN
                     </span>
 
                     <img
