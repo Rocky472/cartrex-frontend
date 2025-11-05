@@ -1,0 +1,26 @@
+@import '../../../index.css';
+
+@layer utilities {
+    .sigin_outer_div{
+          @apply flex w-[662px] px-[1px] pb-[72px] flex-col items-center justify-center
+    }
+    .tittle_line{
+        @apply pb-2 items-center content-center gap-x-4 gap-y-0 self-stretch flex-wrap border-b border-[#06A1DA]
+    }
+    .siginin_title{
+        @apply flex-1 text-[#070054] font-[600] text-[40px] leading-[120%] tracking-[0.8px] uppercase font-[Barlow_Semi_Condensed]
+    }
+    .input_gap{
+        @apply flex w-[660px] flex-col items-center gap-8 
+    }
+    .input_outer_box{
+        @apply flex flex-col items-start gap-4 self-stretch
+    }
+    .input_box{
+        @apply flex h-8 p-2 justify-between items-center self-stretch rounded border border-[#999] bg-[#FFFCFC]
+    }
+    .signin_button{
+        @apply flex  w-[120px] p-xs justify-end items-start rounded-[16px_0_0_0] bg-dark_blue shadow-[0_4px_4px_rgba(50,50,71,0.10),0_4px_8px_rgba(50,50,71,0.12)]
+    }
+   
+}
